@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "target_device": {
+    "name_hint": "pTron BT",
+    "mac_address": "41:42:0E:04:50:34",
+    "model_label": "pTron Studio Classic"
+  },
+  "settings": {
+    "debounce_ms": 60,
+    "multi_tap_window_ms": 0,
+    "long_press_ms": 600,
+    "scroll_speed": 3,
+    "horizontal_scroll_speed": 3,
+    "toggle_shortcut": "Ctrl+Alt+M",
+    "filter_injected_only": false,
+    "suppress_media_keys_in_mouse_mode": true,
+    "auto_switch_headphone_on_disconnect": true,
+    "auto_reconnect": false,
+    "reconnect_interval_sec": 5,
+    "connection_poll_interval_sec": 2.0,
+    "enable_core_audio_volume_monitor": true,
+    "restore_volume_in_mouse_mode": true,
+    "enable_spp_monitor": false,
+    "spp_com_port": "",
+    "log_level": "INFO",
+    "start_minimized": false,
+    "launch_on_startup": false
+  },
+  "modes": {
+    "headphone_mode": {
+      "label": "Headphone Mode",
+      "description": "Preserves normal Bluetooth audio playback, AVRCP media controls, and volume.",
+      "mappings": []
+    },
+    "mouse_mode": {
+      "label": "Mouse Mode",
+      "description": "Routes verified AVRCP media/volume events from headphones to Windows mouse actions.",
+      "mappings": [
+        {
+          "id": "map_play_pause_single",
+          "physical_control": "Multifunction / Play-Pause Button",
+          "event_name": "VK_MEDIA_PLAY_PAUSE",
+          "gesture": "single_press",
+          "action": "left_click",
+          "action_params": {},
+          "availability": "Observed (AVRCP)",
+          "enabled": true,
+          "notes": "Single press on MFB sends AVRCP Play/Pause -> Windows VK_MEDIA_PLAY_PAUSE."
+        },
+        {
+          "id": "map_play_pause_double",
+          "physical_control": "Multifunction / Play-Pause Button (Multi-Tap)",
+          "event_name": "VK_MEDIA_PLAY_PAUSE",
+          "gesture": "double_press",
+          "action": "double_click",
+          "action_params": {},
+          "availability": "Software Interpreted (requires multi_tap_window_ms > 0)",
+          "enabled": false,
+          "notes": "Enable Multi-Tap Window (e.g., 300 ms) in Settings to distinguish double press."
+        },
+        {
+          "id": "map_next_track_single",
+          "physical_control": "Next Track / Vol+ Long Press",
+          "event_name": "VK_MEDIA_NEXT_TRACK",
+          "gesture": "single_press",
+          "action": "right_click",
+          "action_params": {},
+          "availability": "Observed (AVRCP)",
+          "enabled": true,
+          "notes": "AVRCP Next Track -> Windows VK_MEDIA_NEXT_TRACK."
+        },
+        {
+          "id": "map_prev_track_single",
+          "physical_control": "Previous Track / Vol- Long Press",
+          "event_name": "VK_MEDIA_PREV_TRACK",
+          "gesture": "single_press",
+          "action": "middle_click",
+          "action_params": {},
+          "availability": "Observed (AVRCP)",
+          "enabled": true,
+          "notes": "AVRCP Previous Track -> Windows VK_MEDIA_PREV_TRACK."
+        },
+        {
+          "id": "map_volume_up_single",
+          "physical_control": "Volume Up (+)",
+          "event_name": "VK_VOLUME_UP",
+          "gesture": "single_press",
+          "action": "scroll_up",
+          "action_params": {"steps": 3},
+          "availability": "Unverified (depends on AVRCP Volume vs local headset volume)",
+          "enabled": true,
+          "notes": "Verify in Diagnostics whether Vol+ emits VK_VOLUME_UP or AUDIO_VOLUME_UP."
+        },
+        {
+          "id": "map_volume_down_single",
+          "physical_control": "Volume Down (-)",
+          "event_name": "VK_VOLUME_DOWN",
+          "gesture": "single_press",
+          "action": "scroll_down",
+          "action_params": {"steps": 3},
+          "availability": "Unverified (depends on AVRCP Volume vs local headset volume)",
+          "enabled": true,
+          "notes": "Verify in Diagnostics whether Vol- emits VK_VOLUME_DOWN or AUDIO_VOLUME_DOWN."
+        },
+        {
+          "id": "map_audio_vol_up",
+          "physical_control": "Volume Up (+) via AVRCP Absolute Volume",
+          "event_name": "AUDIO_VOLUME_UP",
+          "gesture": "single_press",
+          "action": "scroll_up",
+          "action_params": {"steps": 3},
+          "availability": "Fallback (Core Audio Endpoint Delta)",
+          "enabled": true,
+          "notes": "Fallback if headphones change Windows endpoint volume without VK_VOLUME_UP."
+        },
+        {
+          "id": "map_audio_vol_down",
+          "physical_control": "Volume Down (-) via AVRCP Absolute Volume",
+          "event_name": "AUDIO_VOLUME_DOWN",
+          "gesture": "single_press",
+          "action": "scroll_down",
+          "action_params": {"steps": 3},
+          "availability": "Fallback (Core Audio Endpoint Delta)",
+          "enabled": true,
+          "notes": "Fallback if headphones change Windows endpoint volume without VK_VOLUME_DOWN."
+        },
+        {
+          "id": "map_stop_single",
+          "physical_control": "Stop Media Event",
+          "event_name": "VK_MEDIA_STOP",
+          "gesture": "single_press",
+          "action": "toggle_left_hold",
+          "action_params": {},
+          "availability": "Unverified (AVRCP)",
+          "enabled": false,
+          "notes": "Optional click-and-hold toggle if device emits Stop."
+        }
+      ]
+    }
+  }
+}

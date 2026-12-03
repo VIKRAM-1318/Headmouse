@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="100%" role="img" aria-label="HeadMouse animated hero banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.9"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Canvas & Grid -->
+  <rect x="2" y="2" width="1116" height="336" rx="18" fill="url(#bgGrad)" stroke="#A5B4FC" stroke-width="2"/>
+  <rect x="3" y="3" width="1114" height="334" rx="17" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- Top Eyebrow -->
+  <text x="48" y="48" fill="#94A3B8" font-family="'Cascadia Code','Fira Code',monospace" font-size="12" letter-spacing="2.5">WINDOWS DESKTOP · BLUETOOTH 5.4 AVRCP + WINRT SMTC + SENDINPUT</text>
+  <line x1="48" y1="62" x2="620" y2="62" stroke="#334155" stroke-width="1"/>
+
+  <!-- Hero Title -->
+  <text x="46" y="132" fill="url(#accentGrad)" font-family="'Segoe UI',Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5">HEADMOUSE</text>
+
+  <!-- Subtitle with amber underline -->
+  <text x="48" y="176" fill="#CBD5E1" font-family="'Segoe UI',Arial,sans-serif" font-size="19" font-weight="500">Turn Bluetooth Classic headphones into a</text>
+  <text x="48" y="206" fill="#F8FAFC" font-family="'Segoe UI',Arial,sans-serif" font-size="21" font-weight="700">software-mode Windows mouse controller</text>
+  <line x1="48" y1="215" x2="452" y2="215" stroke="#F59E0B" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="x2" values="140;452;452" dur="2.2s" repeatCount="1" fill="freeze"/>
+  </line>
+  <text x="48" y="246" fill="#94A3B8" font-family="'Segoe UI',Arial,sans-serif" font-size="15">Verified empirically on pTron Studio Classic (0x0642:0x0220) · Zero kernel drivers</text>
+
+  <!-- Status Pills -->
+  <g transform="translate(48, 272)">
+    <rect x="0" y="0" width="166" height="34" rx="17" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <circle cx="20" cy="17" r="4.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="34" y="22" fill="#A7F3D0" font-family="'Cascadia Code',monospace" font-size="12" font-weight="600">MOUSE MODE READY</text>
+
+    <rect x="180" y="0" width="182" height="34" rx="17" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="198" y="22" fill="#7DD3FC" font-family="'Cascadia Code',monospace" font-size="12" font-weight="600">17 / 17 TESTS PASS</text>
+
+    <rect x="376" y="0" width="174" height="34" rx="17" fill="#1E293B" stroke="#818CF8" stroke-width="1.2"/>
+    <text x="394" y="22" fill="#C7D2FE" font-family="'Cascadia Code',monospace" font-size="12" font-weight="600">PYINSTALLER .EXE</text>
+  </g>
+
+  <!-- Animated Signal Telemetry Window (Right Side) -->
+  <g transform="translate(650, 42)">
+    <rect x="0" y="0" width="424" height="256" rx="12" fill="#090D16" stroke="#A5B4FC" stroke-width="1.5"/>
+    <!-- Titlebar -->
+    <circle cx="20" cy="18" r="5" fill="#EF4444"/>
+    <circle cx="38" cy="18" r="5" fill="#F59E0B"/>
+    <circle cx="56" cy="18" r="5" fill="#10B981"/>
+    <text x="160" y="22" fill="#94A3B8" font-family="'Cascadia Code',monospace" font-size="12">headmouse_live.log</text>
+    <line x1="0" y1="34" x2="424" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Live Animated Signal Stream -->
+    <text x="18" y="60" fill="#64748B" font-family="'Cascadia Code',monospace" font-size="12">$ headmouse --device "pTron BT"</text>
+    <text x="18" y="84" fill="#38BDF8" font-family="'Cascadia Code',monospace" font-size="12">[BT]   pTron BT (41:42:0E:04:50:34) · BT 5.4</text>
+    <text x="18" y="106" fill="#A5B4FC" font-family="'Cascadia Code',monospace" font-size="12">[SDP]  0x110B A2DP · 0x110E AVRCP · 0x1101 SPP</text>
+    <text x="18" y="128" fill="#34D399" font-family="'Cascadia Code',monospace" font-size="12">[SMTC] WinRT MediaPlayer session active</text>
+    <text x="18" y="150" fill="#FBBF24" font-family="'Cascadia Code',monospace" font-size="12">[HOOK] WH_KEYBOARD_LL + CoreAudio attached</text>
+
+    <!-- Animated Signal Pulse Bar -->
+    <g transform="translate(18, 170)">
+      <rect x="0" y="0" width="388" height="36" rx="6" fill="#111827" stroke="#334155"/>
+      <text x="12" y="22" fill="#E2E8F0" font-family="'Cascadia Code',monospace" font-size="12">VK_MEDIA_PLAY_PAUSE</text>
+      <text x="184" y="22" fill="#38BDF8" font-family="'Cascadia Code',monospace" font-size="12">──►</text>
+      <text x="220" y="22" fill="#10B981" font-family="'Cascadia Code',monospace" font-size="12" font-weight="700">SendInput(LEFT_CLICK)</text>
+      <circle cx="372" cy="18" r="4" fill="#10B981" filter="url(#glow)">
+        <animate attributeName="r" values="3;6;3" dur="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Footer telemetry -->
+    <text x="18" y="232" fill="#94A3B8" font-family="'Cascadia Code',monospace" font-size="12">mode: MOUSE_MODE · held_buttons: [] · safe</text>
+    <rect x="336" y="220" width="8" height="14" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

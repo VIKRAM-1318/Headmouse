@@ -1,0 +1,26 @@
+# Python & Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller build artifacts & local binaries
+build/
+dist/
+*.manifest
+*.spec.bak
+
+# Local runtime state & user-specific config/logs
+logs/*.log
+logs/diagnostic_report.*
+config/user_config.json
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
