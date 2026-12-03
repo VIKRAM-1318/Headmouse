@@ -172,5 +172,5 @@ Because `pTron Studio Classic` contains **no IMU/gyroscope** and exposes **no HI
 ---
 
 <div align="center">
-  <sub>Engineered by <a href="https://github.com/VIKRAM-1318">Vikram R</a> · <a href="https://vikram-1318.github.io/vikram-portfolio.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/vikram1318">LinkedIn</a> · <a href="mailto:rv367629@gmail.com">Email</a> · MIT License</sub>
+  <sub>Engineered by <a href="https://github.com/VIKRAM-1318">Vikram R</a> · <a href="https://vikram-1318.github.io/vikram-portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/vikram1318">LinkedIn</a> · <a href="mailto:rv367629@gmail.com">Email</a> · MIT License</sub>
 </div>
