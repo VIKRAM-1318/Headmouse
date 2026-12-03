@@ -4,11 +4,12 @@
 
 <br />
 
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284C7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/VIKRAM-1318/HeadMouse)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284C7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/VIKRAM-1318/Headmouse)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![PySide6](https://img.shields.io/badge/GUI-PySide6%20Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
-[![Bluetooth](https://img.shields.io/badge/Bluetooth-Classic%205.4%20AVRCP%20%2B%20SMTC-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)](https://github.com/VIKRAM-1318/HeadMouse)
+[![Bluetooth](https://img.shields.io/badge/Bluetooth-Classic%205.4%20AVRCP%20%2B%20SMTC-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)](https://github.com/VIKRAM-1318/Headmouse)
 [![Tests](https://img.shields.io/badge/Pytest-17%2F17%20Passing-10B981?style=for-the-badge&logo=pytest&logoColor=white)](#testing--verification)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
 
 **Control Windows mouse clicks, drag-and-drop, and scrolling from physical Bluetooth headphone buttons — with full hardware diagnostics, live event telemetry, and zero kernel drivers.**
 
@@ -85,8 +86,8 @@ HeadMouse features a 6-page **PySide6** dark-slate desktop console with system t
 ### 1. Clone & Install
 
 ```powershell
-git clone https://github.com/VIKRAM-1318/HeadMouse.git
-cd HeadMouse
+git clone https://github.com/VIKRAM-1318/Headmouse.git
+cd Headmouse
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
@@ -171,5 +172,5 @@ Because `pTron Studio Classic` contains **no IMU/gyroscope** and exposes **no HI
 ---
 
 <div align="center">
-  <sub>Engineered by <a href="https://github.com/VIKRAM-1318">Vikram R</a> · Built with Python, PySide6, Win32 API & WinRT SMTC</sub>
+  <sub>Engineered by <a href="https://github.com/VIKRAM-1318">Vikram R</a> · <a href="https://vikram-1318.github.io/vikram-portfolio.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/vikram1318">LinkedIn</a> · <a href="mailto:rv367629@gmail.com">Email</a> · MIT License</sub>
 </div>
